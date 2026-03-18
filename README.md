@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rive Preview
 
-## Getting Started
+> A developer handoff tool for inspecting and interacting with Rive animation files.
 
-First, run the development server:
+Rive Preview allows developers and animators to upload a `.riv` file and instantly inspect all of its contents. Built with a core philosophy: **everything is driven by what the Rive runtime exposes** — no hardcoded assumptions about file contents.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+*   **Drag & Drop Upload:** Instantly preview local `.riv` files entirely client-side.
+*   **Artboard Selector:** Switch between multiple artboards within a single file.
+*   **Animations & State Machines:** List, select, and play any animation or state machine.
+*   **State Machine Inputs:** Interact with your state machines in real-time using generated toggles, sliders, and triggers.
+*   **Zoom & Pan:** Easily navigate complex animations with mouse-wheel zoom and middle-click panning.
+*   **Playback Controls:** Play, pause, and stop animations manually.
+*   **Debug Tree:** View the raw contents of the Rive file as a collapsible JSON tree.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Built With
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+*   [Next.js 14+](https://nextjs.org/) (App Router)
+*   [TypeScript](https://www.typescriptlang.org/)
+*   [Tailwind CSS](https://tailwindcss.com/)
+*   [shadcn/ui](https://ui.shadcn.com/)
+*   [@rive-app/canvas](https://rive.app/) (Pinned to v2.35.3)
 
-## Learn More
+## Running Locally
 
-To learn more about Next.js, take a look at the following resources:
+1.  Clone the repository:
+    ```bash
+    git clone https://github.com/your-username/rive-preview.git
+    cd rive-preview
+    ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2.  Install dependencies:
+    ```bash
+    npm install
+    ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3.  Start the development server:
+    ```bash
+    npm run dev
+    ```
 
-## Deploy on Vercel
+4.  Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Design Philosophy
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The application features an Industrial-Editorial Hybrid design. It pairs a dark, moody interface with sharp contrast, utilizing monospace typography (Geist Mono) for technical precision and refined sans-serif (Geist Sans) for the UI. The layout is designed to feel like a "viewport" surrounded by professional developer tools.
+
+## Versioning
+
+This project follows a strict versioned roadmap to build out features incrementally:
+
+*   `v0.1` — Foundation (File load, live preview, canvas rendering)
+*   `v0.2` — Content Discovery (Animations, state machines, playback controls, debug tree)
+*   `v0.3` — Interaction Layer (State machine inputs: booleans, numbers, triggers)
+*   *Upcoming...* Event Log, Layout Controls, Timeline Scrubber, etc.
+
+## License
+
+MIT
